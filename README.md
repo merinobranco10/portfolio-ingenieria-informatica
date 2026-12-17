@@ -57,6 +57,11 @@ Análisis de regresión lineal (League of Legends: kills vs oro)
 Sistema de alerta inteligente con ESP32 y MQTT (simulado en Wokwi)
 Sistema IoT de detección de alertas por voz con Node-RED
 
+### 🤖 Machine Learning
+Detector de fuego y humo con YOLO
+Análisis de texto con NLP: The Office
+Clasificación de órdenes de compra con CatBoost
+
 ## 🚀 Propósito
 
 Este repositorio tiene fines académicos y de aprendizaje, pero también sirve como portafolio técnico para demostrar habilidades en desarrollo de software, análisis de datos e implementación de sistemas.
