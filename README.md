@@ -16,7 +16,7 @@ Consolidar y documentar proyectos realizados en distintas asignaturas, aplicando
 - SQL / MySQL
 
 ### 💻 Desarrollo de software
-- Spring Boot
+- Jakarta REST (Jersey)
 
 ### 🧰 Herramientas de desarrollo
 - NetBeans
@@ -44,7 +44,7 @@ Consolidar y documentar proyectos realizados en distintas asignaturas, aplicando
 ### 💻 Desarrollo de Software
 
 Sistema de gestión de minimarket (Java + MySQL)
-API REST para minimarket (Spring Boot)
+API REST para minimarket (Jakarta REST)
 
 ### 📊 Análisis de Datos y Machine Learning
 
