@@ -16,7 +16,7 @@ Consolidar y documentar proyectos realizados en distintas asignaturas, aplicando
 - SQL / MySQL
 
 ### 💻 Desarrollo de software
-- Jakarta REST (Jersey)
+- Spring Boot
 
 ### 🧰 Herramientas de desarrollo
 - NetBeans
@@ -44,7 +44,7 @@ Consolidar y documentar proyectos realizados en distintas asignaturas, aplicando
 ### 💻 Desarrollo de Software
 
 Sistema de gestión de minimarket (Java + MySQL)
-API REST para minimarket (Jakarta REST)
+API REST para minimarket (Spring Boot)
 
 ### 📊 Análisis de Datos y Machine Learning
 
@@ -57,10 +57,8 @@ Análisis de regresión lineal (League of Legends: kills vs oro)
 Sistema de alerta inteligente con ESP32 y MQTT (simulado en Wokwi)
 Sistema IoT de detección de alertas por voz con Node-RED
 
-### 🤖 Machine Learning
-Detector de fuego y humo con YOLO
-Análisis de texto con NLP: The Office
-Clasificación de órdenes de compra con CatBoost
+### ⛓️ Blockchain
+- [Sello Libertador y trabajos de investigación](Blockchain)
 
 ## 🚀 Propósito
 
